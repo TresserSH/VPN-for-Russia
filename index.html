@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Красивый сайт с анимациями</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="title">Добро пожаловать на сайт</h1>
+            <p class="subtitle">С плавными переходами и анимациями</p>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Скачать Hytale</h2>
+                <p class="section-text">
+                    Бесплатный Hytale без вирусов  <a href="https://www.virustotal.com/gui/home/upload" target="_blank" rel="noopener">Проверить файл на Virus Total</a>
+
+                </p>
+
+                <!-- Кнопка скачивания -->
+                <a href="Hytale_v2026.01.24.torrent" 
+                   class="download-btn"
+                   download="Hytale">
+                    Скачать Hytale
+                </a>
+
+                <!-- Инструкция по установке и настройке -->
+                <div class="installation-instructions">
+                    <h3 class="instructions-title">Инструкция по установке и настройке:</h3>
+                    <ol class="instructions-list">
+                        <li>
+                            Скачать и распаковать в любое место на вашем диске
+                            (главное, чтобы на пути к папке с игрой не было кириллицы).
+                        </li>
+                        <li>
+                            Запуск игры с файла <code>Launcher.bat</code> в главной директории игры.
+                        </li>
+                    </ol>
+
+                    <h4 class="instructions-subtitle">Как изменить игровой никнейм:</h4>
+                    <ol class="instructions-list">
+                        <li>
+                            Откройте блокнотом файл <code>Launcher.bat</code>.
+                        </li>
+                        <li>
+                            Отредактируйте строку <code>set "PLAYER_NAME=%USERNAME%"</code>,
+                            где вместо <code>%USERNAME%</code> нужно указать желаемый никнейм.
+                        </li>
+                        <li>
+                            В итоге строка должна выглядеть так:
+                            <code>set "PLAYER_NAME=YourNickName"</code>.
+                        </li>
+                        <li>
+                            Не забудьте сохранить файл после изменения.
+
+                        
+                        </li>
+                        <li><span class="rainbow-text"> <bold> МИНИМАЛЬНЫЕ СИСТЕМНЫЕ ТРЕБОВАНИЯ:</bold></span><code><bold>Операционная система: Windows 10 (64bit)
+Процессор: Intel Core i5
+Оперативная память: 8Гб
+Видеокарта: Intel UHD Graphics 620
+Памяти на Жестком Диске: 4Гб</bold></code>.</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--secondary">
+            <div class="container">
+                <h2 class="section-title">Вторая секция</h2>
+                <p class="section-text">
+                    Ещё больше контента с красивыми анимациями при прокрутке страницы.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy;Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
